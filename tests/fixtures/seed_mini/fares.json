@@ -1,0 +1,99 @@
+{
+  "provenance_kind": "verified",
+  "source_name": "RTA nol fares and taxi fare pages",
+  "source_url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares/",
+  "as_of": "2026-10-31",
+  "effective_date": "2026-10-31",
+  "nol_card_cost_aed": "25",
+  "nol_card_includes_credit_aed": "19",
+  "nol_zone_fares": [
+    {
+      "id": "nol_silver_1",
+      "journey": "1_zone",
+      "card_type": "silver",
+      "fare_aed": "3.00"
+    },
+    {
+      "id": "nol_silver_2",
+      "journey": "2_zones",
+      "card_type": "silver",
+      "fare_aed": "5.00"
+    },
+    {
+      "id": "nol_silver_3",
+      "journey": "3_plus_zones",
+      "card_type": "silver",
+      "fare_aed": "7.50"
+    },
+    {
+      "id": "nol_gold_1",
+      "journey": "1_zone",
+      "card_type": "gold",
+      "fare_aed": "6.00"
+    },
+    {
+      "id": "nol_gold_2",
+      "journey": "2_zones",
+      "card_type": "gold",
+      "fare_aed": "10.00"
+    },
+    {
+      "id": "nol_gold_3",
+      "journey": "3_plus_zones",
+      "card_type": "gold",
+      "fare_aed": "15.00"
+    },
+    {
+      "id": "nol_red_1",
+      "journey": "1_zone",
+      "card_type": "red",
+      "fare_aed": "4.00"
+    },
+    {
+      "id": "nol_red_2",
+      "journey": "2_zones",
+      "card_type": "red",
+      "fare_aed": "6.00"
+    },
+    {
+      "id": "nol_red_3",
+      "journey": "3_plus_zones",
+      "card_type": "red",
+      "fare_aed": "8.50"
+    }
+  ],
+  "nol_passes_7_day": [
+    {
+      "id": "pass_1_zone",
+      "zones": 1,
+      "fare_aed": "50"
+    },
+    {
+      "id": "pass_2_zones",
+      "zones": 2,
+      "fare_aed": "80"
+    },
+    {
+      "id": "pass_all_zones",
+      "zones": 7,
+      "fare_aed": "110"
+    }
+  ],
+  "abra_crossing_aed": "1",
+  "taxi": {
+    "source_url": "https://www.rta.ae/wps/portal/rta/ae/home/promotion/taxi-fare",
+    "per_km_aed": "2.45",
+    "street_hail_day_start_aed": "5.00",
+    "street_hail_night_start_aed": "5.50",
+    "street_hail_min_fare_aed": "12.00",
+    "ehail_offpeak_start_aed": "9.00",
+    "ehail_peak_start_aed": "13.00",
+    "ehail_overnight_start_aed": "10.00",
+    "ehail_min_fare_aed": "13.00",
+    "airport_pickup_aed": "20.00",
+    "waiting_per_minute_aed": "0.50",
+    "night_start_hour": 22,
+    "night_end_hour": 6,
+    "formula": "max(min_fare, base + km * 2.45 + waiting + salik + surcharges)"
+  }
+}

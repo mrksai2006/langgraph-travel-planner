@@ -1,0 +1,3711 @@
+[
+  {
+    "id": "attr_dubai_museum",
+    "name": "Dubai Museum",
+    "category": "museum",
+    "tags": [
+      "culture",
+      "heritage",
+      "history"
+    ],
+    "lat": 25.2635211,
+    "lng": 55.2971826,
+    "neighborhood_id": "nhood_alfahidi",
+    "visit_minutes": 75,
+    "price_aed": "3",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "14:00",
+          "end": "20:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.dubaiculture.gov.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_al_fahidi",
+    "name": "Al Fahidi Historical Neighbourhood",
+    "category": "heritage",
+    "tags": [
+      "culture",
+      "heritage",
+      "walkable",
+      "low_crowd"
+    ],
+    "lat": 25.264182,
+    "lng": 55.3002047,
+    "neighborhood_id": "nhood_alfahidi",
+    "visit_minutes": 90,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/articles/al-fahidi-historical-neighbourhood/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_shindagha",
+    "name": "Al Shindagha Museum",
+    "category": "museum",
+    "tags": [
+      "culture",
+      "heritage",
+      "history"
+    ],
+    "lat": 25.2664268,
+    "lng": 55.2894519,
+    "neighborhood_id": "nhood_alfahidi",
+    "visit_minutes": 120,
+    "price_aed": "50",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "14:00",
+          "end": "20:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.alshindagha.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_heritage_village",
+    "name": "Heritage Village",
+    "category": "heritage",
+    "tags": [
+      "culture",
+      "heritage",
+      "local_life"
+    ],
+    "lat": 25.2699905,
+    "lng": 55.2911482,
+    "neighborhood_id": "nhood_alseef",
+    "visit_minutes": 60,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_al_seef",
+    "name": "Al Seef Promenade",
+    "category": "waterfront",
+    "tags": [
+      "culture",
+      "walkable",
+      "creek",
+      "low_crowd"
+    ],
+    "lat": 25.2589287,
+    "lng": 55.3106418,
+    "neighborhood_id": "nhood_alseef",
+    "visit_minutes": 60,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_spice_souk",
+    "name": "Spice Souk",
+    "category": "souk",
+    "tags": [
+      "culture",
+      "local_food",
+      "shopping"
+    ],
+    "lat": 25.267564,
+    "lng": 55.297247,
+    "neighborhood_id": "nhood_deira",
+    "visit_minutes": 45,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_gold_souk",
+    "name": "Deira Gold Souk",
+    "category": "souk",
+    "tags": [
+      "culture",
+      "shopping"
+    ],
+    "lat": 25.2700478,
+    "lng": 55.2980805,
+    "neighborhood_id": "nhood_deira",
+    "visit_minutes": 45,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_abra",
+    "name": "Dubai Creek Abra Crossing",
+    "category": "experience",
+    "tags": [
+      "culture",
+      "creek",
+      "local_life",
+      "low_crowd"
+    ],
+    "lat": 25.2589287,
+    "lng": 55.3106418,
+    "neighborhood_id": "nhood_deira",
+    "visit_minutes": 30,
+    "price_aed": "1",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.rta.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_etihad_museum",
+    "name": "Etihad Museum",
+    "category": "museum",
+    "tags": [
+      "culture",
+      "history",
+      "low_crowd"
+    ],
+    "lat": 25.2414327,
+    "lng": 55.269331,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 90,
+    "price_aed": "25",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "14:00",
+          "end": "20:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://etihadmuseum.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_jumeirah_mosque",
+    "name": "Jumeirah Mosque",
+    "category": "mosque",
+    "tags": [
+      "culture",
+      "architecture",
+      "low_crowd"
+    ],
+    "lat": 25.2339344,
+    "lng": 55.2655318,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 60,
+    "price_aed": "25",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_motf",
+    "name": "Museum of the Future",
+    "category": "museum",
+    "tags": [
+      "culture",
+      "innovation",
+      "architecture"
+    ],
+    "lat": 25.2191064,
+    "lng": 55.2818004,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 120,
+    "price_aed": "149",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://museumofthefuture.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_dubai_frame",
+    "name": "Dubai Frame",
+    "category": "attraction",
+    "tags": [
+      "viewpoint",
+      "architecture",
+      "photo"
+    ],
+    "lat": 25.2354561,
+    "lng": 55.3003673,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 75,
+    "price_aed": "50",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.dubaiframe.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_burj_khalifa",
+    "name": "Burj Khalifa At the Top",
+    "category": "viewpoint",
+    "tags": [
+      "icons",
+      "viewpoint",
+      "photo"
+    ],
+    "lat": 25.1970352,
+    "lng": 55.2742132,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 90,
+    "price_aed": "179",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "08:30",
+          "end": "23:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "08:30",
+          "end": "23:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "08:30",
+          "end": "23:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "08:30",
+          "end": "23:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "08:30",
+          "end": "23:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "08:30",
+          "end": "23:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "08:30",
+          "end": "23:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.burjkhalifa.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_dubai_mall",
+    "name": "The Dubai Mall",
+    "category": "mall",
+    "tags": [
+      "shopping",
+      "family",
+      "indoor"
+    ],
+    "lat": 25.1970073,
+    "lng": 55.2785741,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://thedubaimall.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_fountain",
+    "name": "Dubai Fountain",
+    "category": "show",
+    "tags": [
+      "icons",
+      "family",
+      "evening"
+    ],
+    "lat": 25.195305,
+    "lng": 55.2756983,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 45,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "18:00",
+          "end": "23:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "18:00",
+          "end": "23:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "18:00",
+          "end": "23:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "18:00",
+          "end": "23:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "18:00",
+          "end": "23:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "18:00",
+          "end": "23:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "18:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_souk_madinat",
+    "name": "Souk Madinat Jumeirah",
+    "category": "souk",
+    "tags": [
+      "shopping",
+      "dining",
+      "culture"
+    ],
+    "lat": 25.1412,
+    "lng": 55.1855,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 90,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_jumeirah_beach",
+    "name": "Jumeirah Beach",
+    "category": "beach",
+    "tags": [
+      "beaches",
+      "outdoor",
+      "relaxed"
+    ],
+    "lat": 25.1847978,
+    "lng": 55.2241746,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_kite_beach",
+    "name": "Kite Beach",
+    "category": "beach",
+    "tags": [
+      "beaches",
+      "outdoor",
+      "sports",
+      "low_crowd"
+    ],
+    "lat": 25.1629944,
+    "lng": 55.2063507,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_la_mer",
+    "name": "La Mer Beach",
+    "category": "beach",
+    "tags": [
+      "beaches",
+      "family",
+      "dining"
+    ],
+    "lat": 25.2316946,
+    "lng": 55.2586812,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_jbr_beach",
+    "name": "JBR Beach",
+    "category": "beach",
+    "tags": [
+      "beaches",
+      "family",
+      "dining"
+    ],
+    "lat": 25.1847978,
+    "lng": 55.2241746,
+    "neighborhood_id": "nhood_jbr",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_marina_walk",
+    "name": "Dubai Marina Walk",
+    "category": "waterfront",
+    "tags": [
+      "walkable",
+      "dining",
+      "waterfront"
+    ],
+    "lat": 25.0726364,
+    "lng": 55.1243894,
+    "neighborhood_id": "nhood_marina",
+    "visit_minutes": 75,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_ain_dubai",
+    "name": "Ain Dubai",
+    "category": "viewpoint",
+    "tags": [
+      "viewpoint",
+      "family",
+      "icons"
+    ],
+    "lat": 25.080052,
+    "lng": 55.1237894,
+    "neighborhood_id": "nhood_jbr",
+    "visit_minutes": 90,
+    "price_aed": "130",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.aindubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_moe",
+    "name": "Mall of the Emirates",
+    "category": "mall",
+    "tags": [
+      "shopping",
+      "family",
+      "indoor"
+    ],
+    "lat": 25.1182,
+    "lng": 55.2005,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.malloftheemirates.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_ski_dubai",
+    "name": "Ski Dubai",
+    "category": "attraction",
+    "tags": [
+      "family",
+      "indoor",
+      "unique"
+    ],
+    "lat": 25.1173371,
+    "lng": 55.1986127,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 120,
+    "price_aed": "240",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.skidxb.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_miracle_garden",
+    "name": "Dubai Miracle Garden",
+    "category": "garden",
+    "tags": [
+      "family",
+      "photo",
+      "outdoor",
+      "seasonal"
+    ],
+    "lat": 25.0597351,
+    "lng": 55.2447097,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 90,
+    "price_aed": "75",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.dubaimiraclegarden.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_global_village",
+    "name": "Global Village",
+    "category": "attraction",
+    "tags": [
+      "culture",
+      "shopping",
+      "family",
+      "seasonal"
+    ],
+    "lat": 25.0681371,
+    "lng": 55.3064454,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 150,
+    "price_aed": "20",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.globalvillage.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_img",
+    "name": "IMG Worlds of Adventure",
+    "category": "theme_park",
+    "tags": [
+      "family",
+      "indoor"
+    ],
+    "lat": 25.081394,
+    "lng": 55.3183488,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 240,
+    "price_aed": "295",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.imgworlds.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_motiongate",
+    "name": "Motiongate Dubai",
+    "category": "theme_park",
+    "tags": [
+      "family",
+      "outdoor"
+    ],
+    "lat": 24.921604,
+    "lng": 55.0030012,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 240,
+    "price_aed": "265",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.motiongatedubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_legoland",
+    "name": "Legoland Dubai",
+    "category": "theme_park",
+    "tags": [
+      "family",
+      "outdoor"
+    ],
+    "lat": 24.9183643,
+    "lng": 55.0116898,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 240,
+    "price_aed": "265",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.legoland.com/dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_aquarium",
+    "name": "Dubai Aquarium & Underwater Zoo",
+    "category": "aquarium",
+    "tags": [
+      "family",
+      "indoor"
+    ],
+    "lat": 25.1970073,
+    "lng": 55.2785741,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 90,
+    "price_aed": "150",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "high",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.dubaiaquarium.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_green_planet",
+    "name": "The Green Planet",
+    "category": "attraction",
+    "tags": [
+      "family",
+      "indoor",
+      "nature",
+      "low_crowd"
+    ],
+    "lat": 25.184,
+    "lng": 55.276,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 90,
+    "price_aed": "135",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.thegreenplanetdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_d3",
+    "name": "Dubai Design District Walk",
+    "category": "district",
+    "tags": [
+      "culture",
+      "art",
+      "walkable",
+      "low_crowd"
+    ],
+    "lat": 25.1891522,
+    "lng": 55.2981417,
+    "neighborhood_id": "nhood_business_bay",
+    "visit_minutes": 75,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_canal",
+    "name": "Dubai Canal Waterfront",
+    "category": "waterfront",
+    "tags": [
+      "walkable",
+      "photo",
+      "low_crowd"
+    ],
+    "lat": 25.186,
+    "lng": 55.267,
+    "neighborhood_id": "nhood_business_bay",
+    "visit_minutes": 60,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_karama_park",
+    "name": "Karama Walking Circuit",
+    "category": "district",
+    "tags": [
+      "local_life",
+      "local_food",
+      "low_crowd"
+    ],
+    "lat": 25.2485,
+    "lng": 55.304,
+    "neighborhood_id": "nhood_karama",
+    "visit_minutes": 45,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_clocktower",
+    "name": "Deira Clocktower",
+    "category": "landmark",
+    "tags": [
+      "photo",
+      "local_life",
+      "low_crowd"
+    ],
+    "lat": 25.2586502,
+    "lng": 55.3264496,
+    "neighborhood_id": "nhood_deira",
+    "visit_minutes": 20,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_satwa",
+    "name": "Satwa Street Life",
+    "category": "district",
+    "tags": [
+      "local_food",
+      "local_life",
+      "low_crowd"
+    ],
+    "lat": 25.223,
+    "lng": 55.27,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 60,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_city_walk",
+    "name": "City Walk",
+    "category": "district",
+    "tags": [
+      "dining",
+      "shopping",
+      "walkable",
+      "low_crowd"
+    ],
+    "lat": 25.2065,
+    "lng": 55.2615,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 90,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_boxpark",
+    "name": "Boxpark",
+    "category": "district",
+    "tags": [
+      "dining",
+      "shopping",
+      "nightlife",
+      "low_crowd"
+    ],
+    "lat": 25.202,
+    "lng": 55.254,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 75,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_palm_viewpoint",
+    "name": "Palm Jumeirah Viewpoint",
+    "category": "viewpoint",
+    "tags": [
+      "viewpoint",
+      "photo",
+      "icons"
+    ],
+    "lat": 25.1139697,
+    "lng": 55.1398328,
+    "neighborhood_id": "nhood_marina",
+    "visit_minutes": 75,
+    "price_aed": "120",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.theviewpalm.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_bluewaters",
+    "name": "Bluewaters Island Walk",
+    "category": "waterfront",
+    "tags": [
+      "walkable",
+      "family",
+      "dining"
+    ],
+    "lat": 25.0799056,
+    "lng": 55.1219161,
+    "neighborhood_id": "nhood_jbr",
+    "visit_minutes": 75,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_al_quoz",
+    "name": "Alserkal Avenue",
+    "category": "gallery",
+    "tags": [
+      "culture",
+      "art",
+      "low_crowd"
+    ],
+    "lat": 25.14,
+    "lng": 55.225,
+    "neighborhood_id": "nhood_barsha",
+    "visit_minutes": 90,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://alserkal.online/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_ras_al_khor",
+    "name": "Ras Al Khor Wildlife Sanctuary",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "outdoor",
+      "low_crowd",
+      "wildlife"
+    ],
+    "lat": 25.1917984,
+    "lng": 55.3220824,
+    "neighborhood_id": "nhood_business_bay",
+    "visit_minutes": 60,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_creek_park",
+    "name": "Creek Park",
+    "category": "park",
+    "tags": [
+      "family",
+      "outdoor",
+      "low_crowd"
+    ],
+    "lat": 25.236,
+    "lng": 55.328,
+    "neighborhood_id": "nhood_alseef",
+    "visit_minutes": 75,
+    "price_aed": "5",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_safa_park",
+    "name": "Safa Park",
+    "category": "park",
+    "tags": [
+      "family",
+      "outdoor",
+      "low_crowd"
+    ],
+    "lat": 25.185,
+    "lng": 55.248,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 75,
+    "price_aed": "5",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_maneo",
+    "name": "Museum of Illusions Dubai",
+    "category": "museum",
+    "tags": [
+      "family",
+      "indoor",
+      "photo"
+    ],
+    "lat": 25.2644555,
+    "lng": 55.3038559,
+    "neighborhood_id": "nhood_downtown",
+    "visit_minutes": 60,
+    "price_aed": "85",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://museumofillusions.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_frame_zaabeel",
+    "name": "Zabeel Park",
+    "category": "park",
+    "tags": [
+      "family",
+      "outdoor",
+      "low_crowd"
+    ],
+    "lat": 25.234,
+    "lng": 55.295,
+    "neighborhood_id": "nhood_karama",
+    "visit_minutes": 75,
+    "price_aed": "5",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_textile_souk",
+    "name": "Textile Souk",
+    "category": "souk",
+    "tags": [
+      "culture",
+      "shopping",
+      "local_life",
+      "low_crowd"
+    ],
+    "lat": 25.2641413,
+    "lng": 55.296206,
+    "neighborhood_id": "nhood_alfahidi",
+    "visit_minutes": 45,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_dhow_wharfage",
+    "name": "Deira Dhow Wharfage",
+    "category": "waterfront",
+    "tags": [
+      "culture",
+      "creek",
+      "photo",
+      "low_crowd"
+    ],
+    "lat": 25.2559916,
+    "lng": 55.3215437,
+    "neighborhood_id": "nhood_deira",
+    "visit_minutes": 40,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_omani",
+    "name": "Omani House / Al Bastakiya Courtyards",
+    "category": "heritage",
+    "tags": [
+      "culture",
+      "heritage",
+      "architecture",
+      "low_crowd"
+    ],
+    "lat": 25.264182,
+    "lng": 55.3002047,
+    "neighborhood_id": "nhood_alfahidi",
+    "visit_minutes": 45,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_marina_beach",
+    "name": "Dubai Marina Beach",
+    "category": "beach",
+    "tags": [
+      "beaches",
+      "outdoor",
+      "relaxed"
+    ],
+    "lat": 25.076,
+    "lng": 55.1345,
+    "neighborhood_id": "nhood_marina",
+    "visit_minutes": 100,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  }
+]

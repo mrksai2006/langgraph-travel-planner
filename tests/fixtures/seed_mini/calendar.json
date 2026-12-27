@@ -1,0 +1,85 @@
+{
+  "provenance_kind": "estimated",
+  "source_name": "UAE Government public holidays portal (Islamic dates subject to moon sighting)",
+  "source_url": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+  "as_of": "2026-10-31",
+  "friday_prayer": {
+    "start": "12:15",
+    "end": "13:30",
+    "notes": "Typical Dubai Friday congregational prayer window; mosque visits pause around this time."
+  },
+  "events": [
+    {
+      "id": "ramadan_2026",
+      "name": "Ramadan 2026",
+      "kind": "ramadan",
+      "start_date": "2026-02-18",
+      "end_date": "2026-03-19",
+      "notes": "Daytime dining norms change; many restaurants open after sunset. Dates estimated from Eid announcement."
+    },
+    {
+      "id": "eid_fitr_2026",
+      "name": "Eid Al Fitr 2026",
+      "kind": "eid",
+      "start_date": "2026-03-19",
+      "end_date": "2026-03-21",
+      "notes": "Private-sector holiday window announced for 2026; may extend one day if Ramadan had 30 days."
+    },
+    {
+      "id": "eid_adha_2026",
+      "name": "Arafat Day and Eid Al Adha 2026",
+      "kind": "eid",
+      "start_date": "2026-05-26",
+      "end_date": "2026-05-29",
+      "notes": "Subject to moon sighting."
+    },
+    {
+      "id": "national_day_2026",
+      "name": "UAE National Day 2026",
+      "kind": "national_day",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-03",
+      "notes": "Eid Al Etihad \u2014 fixed Gregorian dates."
+    },
+    {
+      "id": "ramadan_2027",
+      "name": "Ramadan 2027",
+      "kind": "ramadan",
+      "start_date": "2027-02-08",
+      "end_date": "2027-03-09",
+      "notes": "Expected start; confirm closer to the date."
+    },
+    {
+      "id": "eid_fitr_2027",
+      "name": "Eid Al Fitr 2027",
+      "kind": "eid",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-11",
+      "notes": "Expected; moon-sighting dependent."
+    },
+    {
+      "id": "national_day_2027",
+      "name": "UAE National Day 2027",
+      "kind": "national_day",
+      "start_date": "2027-12-02",
+      "end_date": "2027-12-03",
+      "notes": "Fixed Gregorian dates."
+    },
+    {
+      "id": "dsf_2027",
+      "name": "Dubai Shopping Festival (typical window)",
+      "kind": "major_event",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-31",
+      "notes": "Approximate seasonal window; verify Visit Dubai events closer to travel."
+    },
+    {
+      "id": "new_year_2027",
+      "name": "Gregorian New Year",
+      "kind": "public_holiday",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "notes": null
+    }
+  ]
+}

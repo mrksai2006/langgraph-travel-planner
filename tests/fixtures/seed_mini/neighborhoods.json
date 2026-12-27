@@ -1,0 +1,36 @@
+[
+  {
+    "id": "nhood_alfahidi",
+    "name": "Al Fahidi / Bur Dubai",
+    "lat": 25.2635,
+    "lng": 55.2972,
+    "vibe_tags": [
+      "culture",
+      "heritage",
+      "walkable"
+    ],
+    "avg_hotel_tier": "budget",
+    "nearest_metro": "Al Fahidi",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_deira",
+    "name": "Deira",
+    "lat": 25.2691743,
+    "lng": 55.3076094,
+    "vibe_tags": [
+      "souks",
+      "creek",
+      "local_food"
+    ],
+    "avg_hotel_tier": "budget",
+    "nearest_metro": "Baniyas Square",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  }
+]

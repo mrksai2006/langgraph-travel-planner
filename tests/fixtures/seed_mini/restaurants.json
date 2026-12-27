@@ -1,0 +1,78 @@
+[
+  {
+    "id": "rest_001_arabian_tea_house_cafe",
+    "name": "Arabian Tea House Cafe",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "60",
+    "price_per_person_max_aed": "120",
+    "lat": 25.1984766,
+    "lng": 55.2415807,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food",
+      "culture",
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_002_bastakiah_nights",
+    "name": "Bastakiah Nights",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "160",
+    "lat": 25.263,
+    "lng": 55.2978,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food",
+      "heritage"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_003_local_house_restaurant",
+    "name": "Local House Restaurant",
+    "cuisine": "emirati",
+    "tier": "budget",
+    "price_per_person_min_aed": "40",
+    "price_per_person_max_aed": "80",
+    "lat": 25.264,
+    "lng": 55.2968,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_004_bayt_al_wakeel",
+    "name": "Bayt Al Wakeel",
+    "cuisine": "seafood",
+    "tier": "budget",
+    "price_per_person_min_aed": "35",
+    "price_per_person_max_aed": "70",
+    "lat": 25.2647854,
+    "lng": 55.2940233,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food",
+      "creek"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  }
+]

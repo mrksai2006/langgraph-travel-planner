@@ -1,0 +1,206 @@
+[
+  {
+    "id": "example_problem_statement",
+    "raw_text": "Plan a 4-day trip to Dubai with a budget of AED 5,000, excluding flights. I enjoy cultural attractions, local food, and beaches. I prefer affordable hotels and want to avoid crowded places.",
+    "expected": {
+      "num_days": 4,
+      "budget_aed": "5000",
+      "travelers": 1,
+      "destination": "Dubai",
+      "excludes_flights": true,
+      "hotel_preference": "budget",
+      "crowd_tolerance": "low",
+      "interests_any_of": [["culture"], ["local food", "food"], ["beaches", "beach"]]
+    }
+  },
+  {
+    "id": "short_budget_mid",
+    "raw_text": "3 days in Dubai, AED 8000, mid-range hotel, shopping and food for 2 people",
+    "expected": {
+      "num_days": 3,
+      "budget_aed": "8000",
+      "travelers": 2,
+      "destination": "Dubai",
+      "hotel_preference": "mid_range",
+      "interests_any_of": [["shopping"], ["food", "local food"]]
+    }
+  },
+  {
+    "id": "one_day_beach",
+    "raw_text": "One day Dubai beach trip, budget AED 1200, stay somewhere cheap",
+    "expected": {
+      "num_days": 1,
+      "budget_aed": "1200",
+      "destination": "Dubai",
+      "hotel_preference": "budget",
+      "interests_any_of": [["beaches", "beach"]]
+    }
+  },
+  {
+    "id": "seven_day_family",
+    "raw_text": "Family of 4, 7 days Dubai, AED 20000, upscale hotel, family attractions, avoid nightlife",
+    "expected": {
+      "num_days": 7,
+      "budget_aed": "20000",
+      "travelers": 4,
+      "hotel_preference": "upscale",
+      "must_avoid_contains": ["nightlife"],
+      "interests_any_of": [["family"]]
+    }
+  },
+  {
+    "id": "dxb_alias",
+    "raw_text": "5 nights DXB, AED 9000 total, culture museums and heritage, low crowds",
+    "expected": {
+      "num_days": 5,
+      "budget_aed": "9000",
+      "destination": "Dubai",
+      "crowd_tolerance": "low",
+      "interests_any_of": [["culture"]]
+    }
+  },
+  {
+    "id": "must_include_burj",
+    "raw_text": "4 day Dubai trip AED 6000. Must include Burj Khalifa. Culture and food.",
+    "expected": {
+      "num_days": 4,
+      "budget_aed": "6000",
+      "must_include_contains": ["Burj"],
+      "interests_any_of": [["culture"], ["food", "local food"]]
+    }
+  },
+  {
+    "id": "luxury_couple",
+    "raw_text": "Romantic 2-day Dubai getaway for 2, luxury hotel, AED 15000, beaches",
+    "expected": {
+      "num_days": 2,
+      "budget_aed": "15000",
+      "travelers": 2,
+      "hotel_preference": "upscale",
+      "interests_any_of": [["beaches", "beach"]]
+    }
+  },
+  {
+    "id": "default_travelers",
+    "raw_text": "Plan 4 days in Dubai around culture with AED 5000",
+    "expected": {
+      "num_days": 4,
+      "budget_aed": "5000",
+      "destination": "Dubai",
+      "interests_any_of": [["culture"]]
+    }
+  },
+  {
+    "id": "flights_excluded_explicit",
+    "raw_text": "Dubai weekend 2 days AED 3000 excluding flights, local food focus",
+    "expected": {
+      "num_days": 2,
+      "budget_aed": "3000",
+      "excludes_flights": true,
+      "interests_any_of": [["local food", "food"]]
+    }
+  },
+  {
+    "id": "crowd_medium_shopping",
+    "raw_text": "6 days Dubai AED 12000, shopping and beaches, mid range hotel ok with normal crowds",
+    "expected": {
+      "num_days": 6,
+      "budget_aed": "12000",
+      "hotel_preference": "mid_range",
+      "interests_any_of": [["shopping"], ["beaches", "beach"]]
+    }
+  },
+  {
+    "id": "affordable_synonym",
+    "raw_text": "3-day Dubai itinerary, AED 4000, affordable hotels, culture and beaches",
+    "expected": {
+      "num_days": 3,
+      "budget_aed": "4000",
+      "hotel_preference": "budget",
+      "interests_any_of": [["culture"], ["beaches", "beach"]]
+    }
+  },
+  {
+    "id": "avoid_crowds_phrasing",
+    "raw_text": "Four days Dubai AED 5500. I hate crowds. Museums and local cuisine.",
+    "expected": {
+      "num_days": 4,
+      "budget_aed": "5500",
+      "crowd_tolerance": "low",
+      "interests_any_of": [["culture"], ["local food", "food"]]
+    }
+  },
+  {
+    "id": "solo_nature",
+    "raw_text": "Solo traveler, 5 days in Dubai, nature and parks, AED 7000, mid-range",
+    "expected": {
+      "num_days": 5,
+      "budget_aed": "7000",
+      "travelers": 1,
+      "hotel_preference": "mid_range",
+      "interests_any_of": [["nature"]]
+    }
+  },
+  {
+    "id": "three_travelers",
+    "raw_text": "Dubai for 3 friends, 4 days, budget hotels, AED 9000, beaches and shopping",
+    "expected": {
+      "num_days": 4,
+      "budget_aed": "9000",
+      "travelers": 3,
+      "hotel_preference": "budget",
+      "interests_any_of": [["beaches", "beach"], ["shopping"]]
+    }
+  },
+  {
+    "id": "must_avoid_theme_parks",
+    "raw_text": "Dubai 3 days AED 4500 culture focused. Avoid theme parks.",
+    "expected": {
+      "num_days": 3,
+      "budget_aed": "4500",
+      "must_avoid_contains": ["theme"],
+      "interests_any_of": [["culture"]]
+    }
+  },
+  {
+    "id": "week_long_culture",
+    "raw_text": "A week in Dubai exploring heritage and mosques, AED 10000, quiet places preferred",
+    "expected": {
+      "num_days": 7,
+      "budget_aed": "10000",
+      "crowd_tolerance": "low",
+      "interests_any_of": [["culture"]]
+    }
+  },
+  {
+    "id": "missing_budget_defaults_ok",
+    "raw_text": "Plan a 2-day Dubai culture trip for me",
+    "expected": {
+      "num_days": 2,
+      "destination": "Dubai",
+      "interests_any_of": [["culture"]],
+      "budget_aed_positive": true
+    }
+  },
+  {
+    "id": "out_of_scope_paris",
+    "raw_text": "Plan a 4-day trip to Paris with AED 5000",
+    "expected": {
+      "out_of_scope": true
+    }
+  },
+  {
+    "id": "out_of_scope_ten_days",
+    "raw_text": "10-day Dubai mega trip, AED 30000, beaches and culture",
+    "expected": {
+      "out_of_scope": true
+    }
+  },
+  {
+    "id": "out_of_scope_tokyo",
+    "raw_text": "I want to visit Tokyo for 5 days with a 8000 AED budget",
+    "expected": {
+      "out_of_scope": true
+    }
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "food_street",
+    "category": "food",
+    "tier": "street",
+    "min_aed": "15",
+    "max_aed": "35",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "food_budget",
+    "category": "food",
+    "tier": "budget",
+    "min_aed": "15",
+    "max_aed": "35",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "food_casual",
+    "category": "food",
+    "tier": "casual",
+    "min_aed": "40",
+    "max_aed": "90",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "food_mid_range",
+    "category": "food",
+    "tier": "mid_range",
+    "min_aed": "90",
+    "max_aed": "200",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "food_fine",
+    "category": "food",
+    "tier": "upscale",
+    "min_aed": "250",
+    "max_aed": "600",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "hotel_budget",
+    "category": "hotel",
+    "tier": "budget",
+    "min_aed": "180",
+    "max_aed": "350",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "hotel_mid",
+    "category": "hotel",
+    "tier": "mid_range",
+    "min_aed": "350",
+    "max_aed": "700",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "hotel_upscale",
+    "category": "hotel",
+    "tier": "upscale",
+    "min_aed": "700",
+    "max_aed": "2000",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attraction_free",
+    "category": "attraction",
+    "tier": "free",
+    "min_aed": "0",
+    "max_aed": "0",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attraction_paid_low",
+    "category": "attraction",
+    "tier": "low",
+    "min_aed": "20",
+    "max_aed": "80",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attraction_paid_mid",
+    "category": "attraction",
+    "tier": "mid",
+    "min_aed": "80",
+    "max_aed": "180",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attraction_paid_high",
+    "category": "attraction",
+    "tier": "high",
+    "min_aed": "180",
+    "max_aed": "350",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "transport_metro_day",
+    "category": "transport",
+    "tier": "metro",
+    "min_aed": "10",
+    "max_aed": "30",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "transport_taxi_leg",
+    "category": "transport",
+    "tier": "taxi",
+    "min_aed": "12",
+    "max_aed": "80",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research §7)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  }
+]

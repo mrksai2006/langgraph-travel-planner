@@ -1,0 +1,47 @@
+[
+  {
+    "id": "hotel_001_premier_inn_dubai_international_airport",
+    "name": "Premier Inn Dubai International Airport",
+    "neighborhood_id": "nhood_deira",
+    "tier": "budget",
+    "nightly_min_aed": "220",
+    "nightly_max_aed": "320",
+    "lat": 25.2427245,
+    "lng": 55.3589869,
+    "nearest_metro": "GGICO",
+    "provenance_kind": "estimated",
+    "source_name": "Curated public listing ranges; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-stay/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "hotel_002_holiday_inn_express_dubai_airport",
+    "name": "Holiday Inn Express Dubai Airport",
+    "neighborhood_id": "nhood_deira",
+    "tier": "budget",
+    "nightly_min_aed": "230",
+    "nightly_max_aed": "340",
+    "lat": 25.2424892,
+    "lng": 55.3595555,
+    "nearest_metro": "Airport Terminal 1",
+    "provenance_kind": "estimated",
+    "source_name": "Curated public listing ranges; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-stay/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "hotel_003_ibis_styles_dubai_airport",
+    "name": "Ibis Styles Dubai Airport",
+    "neighborhood_id": "nhood_deira",
+    "tier": "budget",
+    "nightly_min_aed": "210",
+    "nightly_max_aed": "310",
+    "lat": 25.2505243,
+    "lng": 55.3442014,
+    "nearest_metro": "GGICO",
+    "provenance_kind": "estimated",
+    "source_name": "Curated public listing ranges; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-stay/",
+    "as_of": "2026-10-31"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "metro_centrepoint_red",
+    "name": "Centrepoint",
+    "lat": 25.2303111,
+    "lng": 55.3911232,
+    "line": "Red",
+    "line_order": 1,
+    "zone": 3,
+    "provenance_kind": "verified",
+    "source_name": "OpenStreetMap Dubai Metro stations",
+    "source_url": "https://www.openstreetmap.org/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "metro_emirates_red",
+    "name": "Emirates",
+    "lat": 25.2410612,
+    "lng": 55.36568,
+    "line": "Red",
+    "line_order": 2,
+    "zone": 3,
+    "provenance_kind": "verified",
+    "source_name": "OpenStreetMap Dubai Metro stations",
+    "source_url": "https://www.openstreetmap.org/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "metro_airport_terminal_3_red",
+    "name": "Airport Terminal 3",
+    "lat": 25.245027,
+    "lng": 55.3594972,
+    "line": "Red",
+    "line_order": 3,
+    "zone": 3,
+    "provenance_kind": "verified",
+    "source_name": "OpenStreetMap Dubai Metro stations",
+    "source_url": "https://www.openstreetmap.org/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "metro_airport_terminal_1_red",
+    "name": "Airport Terminal 1",
+    "lat": 25.2484769,
+    "lng": 55.3523558,
+    "line": "Red",
+    "line_order": 4,
+    "zone": 3,
+    "provenance_kind": "verified",
+    "source_name": "OpenStreetMap Dubai Metro stations",
+    "source_url": "https://www.openstreetmap.org/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "metro_ggico_red",
+    "name": "GGICO",
+    "lat": 25.2494824,
+    "lng": 55.3399801,
+    "line": "Red",
+    "line_order": 5,
+    "zone": 2,
+    "provenance_kind": "verified",
+    "source_name": "OpenStreetMap Dubai Metro stations",
+    "source_url": "https://www.openstreetmap.org/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "metro_baniyas_square_green",
+    "name": "Baniyas Square",
+    "lat": 25.2691743,
+    "lng": 55.3076094,
+    "line": "Green",
+    "line_order": 11,
+    "zone": 1,
+    "provenance_kind": "verified",
+    "source_name": "OpenStreetMap Dubai Metro stations",
+    "source_url": "https://www.openstreetmap.org/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "metro_al_fahidi_green",
+    "name": "Al Fahidi",
+    "lat": 25.2628,
+    "lng": 55.297,
+    "line": "Green",
+    "line_order": 15,
+    "zone": 1,
+    "provenance_kind": "estimated",
+    "source_name": "Curated metro pin (station missing or renamed in OSM extract)",
+    "source_url": "https://www.rta.ae/",
+    "as_of": "2026-10-31"
+  }
+]

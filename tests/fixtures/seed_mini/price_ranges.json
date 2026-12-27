@@ -1,0 +1,35 @@
+[
+  {
+    "id": "food_street",
+    "category": "food",
+    "tier": "street",
+    "min_aed": "15",
+    "max_aed": "35",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research \u00a77)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "food_budget",
+    "category": "food",
+    "tier": "budget",
+    "min_aed": "15",
+    "max_aed": "35",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research \u00a77)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "food_casual",
+    "category": "food",
+    "tier": "casual",
+    "min_aed": "40",
+    "max_aed": "90",
+    "provenance_kind": "estimated",
+    "source_name": "Curated AED category defaults (research \u00a77)",
+    "source_url": "https://www.visitdubai.com",
+    "as_of": "2026-10-31"
+  }
+]

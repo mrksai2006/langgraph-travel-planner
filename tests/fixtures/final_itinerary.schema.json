@@ -1,0 +1,1011 @@
+{
+  "$defs": {
+    "AgentLatency": {
+      "additionalProperties": false,
+      "properties": {
+        "agent": {
+          "minLength": 1,
+          "title": "Agent",
+          "type": "string"
+        },
+        "latency_ms": {
+          "minimum": 0,
+          "title": "Latency Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "agent",
+        "latency_ms"
+      ],
+      "title": "AgentLatency",
+      "type": "object"
+    },
+    "AttractionSwapChange": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "attraction_swap",
+          "default": "attraction_swap",
+          "title": "Kind",
+          "type": "string"
+        },
+        "remove_id": {
+          "minLength": 1,
+          "title": "Remove Id",
+          "type": "string"
+        },
+        "add_id": {
+          "minLength": 1,
+          "title": "Add Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "remove_id",
+        "add_id"
+      ],
+      "title": "AttractionSwapChange",
+      "type": "object"
+    },
+    "BudgetAlternative": {
+      "additionalProperties": false,
+      "description": "A ranked way to spend less. ``change`` is what the budget service applies.",
+      "properties": {
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "saving_aed": {
+          "title": "Saving Aed",
+          "type": "string"
+        },
+        "change": {
+          "discriminator": {
+            "mapping": {
+              "attraction_swap": "#/$defs/AttractionSwapChange",
+              "food_tier": "#/$defs/FoodTierChange",
+              "hotel_tier": "#/$defs/HotelTierChange",
+              "transport_mode": "#/$defs/TransportModeChange"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/HotelTierChange"
+            },
+            {
+              "$ref": "#/$defs/AttractionSwapChange"
+            },
+            {
+              "$ref": "#/$defs/TransportModeChange"
+            },
+            {
+              "$ref": "#/$defs/FoodTierChange"
+            }
+          ],
+          "title": "Change"
+        }
+      },
+      "required": [
+        "description",
+        "saving_aed",
+        "change"
+      ],
+      "title": "BudgetAlternative",
+      "type": "object"
+    },
+    "BudgetBreakdown": {
+      "additionalProperties": false,
+      "description": "Category totals in AED. ``total`` includes the buffer.",
+      "properties": {
+        "accommodation": {
+          "title": "Accommodation",
+          "type": "string"
+        },
+        "food": {
+          "title": "Food",
+          "type": "string"
+        },
+        "transport": {
+          "title": "Transport",
+          "type": "string"
+        },
+        "activities": {
+          "title": "Activities",
+          "type": "string"
+        },
+        "buffer": {
+          "title": "Buffer",
+          "type": "string"
+        },
+        "total": {
+          "title": "Total",
+          "type": "string"
+        },
+        "within_budget": {
+          "title": "Within Budget",
+          "type": "boolean"
+        },
+        "alternatives": {
+          "items": {
+            "$ref": "#/$defs/BudgetAlternative"
+          },
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "items": {
+          "items": {
+            "$ref": "#/$defs/CostItem"
+          },
+          "title": "Items",
+          "type": "array"
+        },
+        "by_provenance": {
+          "$ref": "#/$defs/ProvenanceAmounts"
+        },
+        "minimum_feasible_aed": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Minimum Feasible Aed"
+        }
+      },
+      "required": [
+        "accommodation",
+        "food",
+        "transport",
+        "activities",
+        "buffer",
+        "total",
+        "within_budget",
+        "by_provenance"
+      ],
+      "title": "BudgetBreakdown",
+      "type": "object"
+    },
+    "CostCategory": {
+      "enum": [
+        "accommodation",
+        "food",
+        "transport",
+        "activities",
+        "buffer"
+      ],
+      "title": "CostCategory",
+      "type": "string"
+    },
+    "CostItem": {
+      "additionalProperties": false,
+      "description": "One priced line. ``ref_id`` points at the hotel, place, or leg it came from.",
+      "properties": {
+        "category": {
+          "$ref": "#/$defs/CostCategory"
+        },
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "amount_aed": {
+          "title": "Amount Aed",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "ref_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ref Id"
+        }
+      },
+      "required": [
+        "category",
+        "label",
+        "amount_aed",
+        "provenance"
+      ],
+      "title": "CostItem",
+      "type": "object"
+    },
+    "CrowdTolerance": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "CrowdTolerance",
+      "type": "string"
+    },
+    "DayPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "day": {
+          "maximum": 7,
+          "minimum": 1,
+          "title": "Day",
+          "type": "integer"
+        },
+        "theme": {
+          "default": "",
+          "title": "Theme",
+          "type": "string"
+        },
+        "activities": {
+          "items": {
+            "$ref": "#/$defs/ScheduledActivity"
+          },
+          "title": "Activities",
+          "type": "array"
+        },
+        "legs": {
+          "items": {
+            "$ref": "#/$defs/RouteLeg"
+          },
+          "title": "Legs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "day"
+      ],
+      "title": "DayPlan",
+      "type": "object"
+    },
+    "FoodTierChange": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "food_tier",
+          "default": "food_tier",
+          "title": "Kind",
+          "type": "string"
+        },
+        "tier": {
+          "$ref": "#/$defs/HotelTier"
+        }
+      },
+      "required": [
+        "tier"
+      ],
+      "title": "FoodTierChange",
+      "type": "object"
+    },
+    "GeoPoint": {
+      "additionalProperties": false,
+      "properties": {
+        "lat": {
+          "maximum": 90,
+          "minimum": -90,
+          "title": "Lat",
+          "type": "number"
+        },
+        "lng": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Lng",
+          "type": "number"
+        }
+      },
+      "required": [
+        "lat",
+        "lng"
+      ],
+      "title": "GeoPoint",
+      "type": "object"
+    },
+    "Hotel": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "neighborhood_id": {
+          "minLength": 1,
+          "title": "Neighborhood Id",
+          "type": "string"
+        },
+        "neighborhood": {
+          "minLength": 1,
+          "title": "Neighborhood",
+          "type": "string"
+        },
+        "tier": {
+          "$ref": "#/$defs/HotelTier"
+        },
+        "nightly_aed": {
+          "$ref": "#/$defs/PriceRange"
+        },
+        "location": {
+          "$ref": "#/$defs/GeoPoint"
+        },
+        "nearest_metro": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Nearest Metro"
+        },
+        "source": {
+          "$ref": "#/$defs/Provenance"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "neighborhood_id",
+        "neighborhood",
+        "tier",
+        "nightly_aed",
+        "location",
+        "source"
+      ],
+      "title": "Hotel",
+      "type": "object"
+    },
+    "HotelTier": {
+      "enum": [
+        "budget",
+        "mid_range",
+        "upscale"
+      ],
+      "title": "HotelTier",
+      "type": "string"
+    },
+    "HotelTierChange": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "hotel_tier",
+          "default": "hotel_tier",
+          "title": "Kind",
+          "type": "string"
+        },
+        "tier": {
+          "$ref": "#/$defs/HotelTier"
+        }
+      },
+      "required": [
+        "tier"
+      ],
+      "title": "HotelTierChange",
+      "type": "object"
+    },
+    "IssueCategory": {
+      "description": "Review issue categories. Values match the routing keys in architecture \u00a76.",
+      "enum": [
+        "budget",
+        "schedule",
+        "duplicate",
+        "preference",
+        "missing_info",
+        "scope"
+      ],
+      "title": "IssueCategory",
+      "type": "string"
+    },
+    "PriceRange": {
+      "additionalProperties": false,
+      "description": "An inclusive AED range. Both ends keep full decimal precision.",
+      "properties": {
+        "min_aed": {
+          "title": "Min Aed",
+          "type": "string"
+        },
+        "max_aed": {
+          "title": "Max Aed",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        }
+      },
+      "required": [
+        "min_aed",
+        "max_aed",
+        "provenance"
+      ],
+      "title": "PriceRange",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "description": "Where a fact came from, and how much trust to put in it.",
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/ProvenanceKind"
+        },
+        "source_name": {
+          "minLength": 1,
+          "title": "Source Name",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "reference_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference Url"
+        }
+      },
+      "required": [
+        "kind",
+        "source_name"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "ProvenanceAmounts": {
+      "additionalProperties": false,
+      "description": "How much of a total is verified, returned by an API, or estimated.",
+      "properties": {
+        "verified": {
+          "default": "0",
+          "title": "Verified",
+          "type": "string"
+        },
+        "api": {
+          "default": "0",
+          "title": "Api",
+          "type": "string"
+        },
+        "estimated": {
+          "default": "0",
+          "title": "Estimated",
+          "type": "string"
+        }
+      },
+      "title": "ProvenanceAmounts",
+      "type": "object"
+    },
+    "ProvenanceKind": {
+      "enum": [
+        "verified",
+        "api",
+        "estimated"
+      ],
+      "title": "ProvenanceKind",
+      "type": "string"
+    },
+    "ReviewIssue": {
+      "additionalProperties": false,
+      "properties": {
+        "rule_id": {
+          "pattern": "^[A-Z]{2,4}-\\d{3}$",
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "severity": {
+          "$ref": "#/$defs/Severity"
+        },
+        "category": {
+          "$ref": "#/$defs/IssueCategory"
+        },
+        "target": {
+          "minLength": 1,
+          "title": "Target",
+          "type": "string"
+        },
+        "message": {
+          "minLength": 1,
+          "title": "Message",
+          "type": "string"
+        },
+        "suggested_fix": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Suggested Fix"
+        }
+      },
+      "required": [
+        "rule_id",
+        "severity",
+        "category",
+        "target",
+        "message"
+      ],
+      "title": "ReviewIssue",
+      "type": "object"
+    },
+    "ReviewReport": {
+      "additionalProperties": false,
+      "description": "``passed`` is false when any issue is a blocker. Warnings alone do not fail the plan.",
+      "properties": {
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/ReviewIssue"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "iteration": {
+          "minimum": 0,
+          "title": "Iteration",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "passed",
+        "iteration"
+      ],
+      "title": "ReviewReport",
+      "type": "object"
+    },
+    "RouteLeg": {
+      "additionalProperties": false,
+      "properties": {
+        "from_id": {
+          "minLength": 1,
+          "title": "From Id",
+          "type": "string"
+        },
+        "to_id": {
+          "minLength": 1,
+          "title": "To Id",
+          "type": "string"
+        },
+        "mode": {
+          "$ref": "#/$defs/TransportMode"
+        },
+        "duration_minutes": {
+          "minimum": 0,
+          "title": "Duration Minutes",
+          "type": "integer"
+        },
+        "distance_km": {
+          "minimum": 0,
+          "title": "Distance Km",
+          "type": "number"
+        },
+        "cost_aed": {
+          "title": "Cost Aed",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Provenance"
+        }
+      },
+      "required": [
+        "from_id",
+        "to_id",
+        "mode",
+        "duration_minutes",
+        "distance_km",
+        "cost_aed",
+        "source"
+      ],
+      "title": "RouteLeg",
+      "type": "object"
+    },
+    "RunMetadata": {
+      "additionalProperties": false,
+      "description": "End-of-run metrics from architecture \u00a715.",
+      "properties": {
+        "run_id": {
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "started_at": {
+          "format": "date-time",
+          "title": "Started At",
+          "type": "string"
+        },
+        "finished_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Finished At"
+        },
+        "latency_ms": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Latency Ms"
+        },
+        "agent_latency_ms": {
+          "items": {
+            "$ref": "#/$defs/AgentLatency"
+          },
+          "title": "Agent Latency Ms",
+          "type": "array"
+        },
+        "llm_calls": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Llm Calls",
+          "type": "integer"
+        },
+        "total_tokens": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Total Tokens",
+          "type": "integer"
+        },
+        "tool_calls": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Tool Calls",
+          "type": "integer"
+        },
+        "weather_source": {
+          "$ref": "#/$defs/WeatherSource",
+          "default": "none"
+        },
+        "revisions": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Revisions",
+          "type": "integer"
+        },
+        "issues_resolved": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues Resolved",
+          "type": "array"
+        },
+        "rule_pass_rate": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rule Pass Rate"
+        },
+        "budget_headroom_aed": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Budget Headroom Aed"
+        }
+      },
+      "required": [
+        "run_id",
+        "started_at"
+      ],
+      "title": "RunMetadata",
+      "type": "object"
+    },
+    "ScheduledActivity": {
+      "additionalProperties": false,
+      "description": "A timed stop. ``activity_id`` refers to an attraction or restaurant.",
+      "properties": {
+        "start": {
+          "format": "time",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "format": "time",
+          "title": "End",
+          "type": "string"
+        },
+        "activity_id": {
+          "minLength": 1,
+          "title": "Activity Id",
+          "type": "string"
+        },
+        "is_meal": {
+          "default": false,
+          "title": "Is Meal",
+          "type": "boolean"
+        },
+        "meal_slot": {
+          "anyOf": [
+            {
+              "enum": [
+                "lunch",
+                "dinner"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Meal Slot"
+        },
+        "kind": {
+          "default": "attraction",
+          "enum": [
+            "attraction",
+            "restaurant"
+          ],
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "activity_id"
+      ],
+      "title": "ScheduledActivity",
+      "type": "object"
+    },
+    "Severity": {
+      "enum": [
+        "info",
+        "warning",
+        "blocker"
+      ],
+      "title": "Severity",
+      "type": "string"
+    },
+    "TransportMode": {
+      "enum": [
+        "walk",
+        "metro",
+        "bus",
+        "taxi"
+      ],
+      "title": "TransportMode",
+      "type": "string"
+    },
+    "TransportModeChange": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "transport_mode",
+          "default": "transport_mode",
+          "title": "Kind",
+          "type": "string"
+        },
+        "from_id": {
+          "minLength": 1,
+          "title": "From Id",
+          "type": "string"
+        },
+        "to_id": {
+          "minLength": 1,
+          "title": "To Id",
+          "type": "string"
+        },
+        "mode": {
+          "$ref": "#/$defs/TransportMode"
+        }
+      },
+      "required": [
+        "from_id",
+        "to_id",
+        "mode"
+      ],
+      "title": "TransportModeChange",
+      "type": "object"
+    },
+    "TripRequest": {
+      "additionalProperties": false,
+      "description": "Parsed trip constraints. Days, budget, and party size are validated here.",
+      "properties": {
+        "interests": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Interests",
+          "type": "array"
+        },
+        "hotel_preference": {
+          "$ref": "#/$defs/HotelTier",
+          "default": "mid_range"
+        },
+        "crowd_tolerance": {
+          "$ref": "#/$defs/CrowdTolerance",
+          "default": "medium"
+        },
+        "must_include": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Must Include",
+          "type": "array"
+        },
+        "must_avoid": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Must Avoid",
+          "type": "array"
+        },
+        "num_days": {
+          "maximum": 7,
+          "minimum": 1,
+          "title": "Num Days",
+          "type": "integer"
+        },
+        "start_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start Date"
+        },
+        "budget_aed": {
+          "title": "Budget Aed",
+          "type": "string"
+        },
+        "excludes_flights": {
+          "default": true,
+          "title": "Excludes Flights",
+          "type": "boolean"
+        },
+        "travelers": {
+          "default": 1,
+          "minimum": 1,
+          "title": "Travelers",
+          "type": "integer"
+        },
+        "destination": {
+          "default": "Dubai",
+          "title": "Destination",
+          "type": "string"
+        },
+        "raw_text": {
+          "minLength": 1,
+          "title": "Raw Text",
+          "type": "string"
+        },
+        "assumptions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Assumptions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "num_days",
+        "budget_aed",
+        "raw_text"
+      ],
+      "title": "TripRequest",
+      "type": "object"
+    },
+    "WeatherSource": {
+      "enum": [
+        "open-meteo",
+        "climate-normals",
+        "none"
+      ],
+      "title": "WeatherSource",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "The plan handed to the UI. This is the success contract for a produced itinerary.",
+  "properties": {
+    "request": {
+      "$ref": "#/$defs/TripRequest"
+    },
+    "hotel": {
+      "$ref": "#/$defs/Hotel"
+    },
+    "days": {
+      "items": {
+        "$ref": "#/$defs/DayPlan"
+      },
+      "title": "Days",
+      "type": "array"
+    },
+    "budget": {
+      "$ref": "#/$defs/BudgetBreakdown"
+    },
+    "review": {
+      "$ref": "#/$defs/ReviewReport"
+    },
+    "assumptions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "narrative": {
+      "default": "",
+      "title": "Narrative",
+      "type": "string"
+    },
+    "metadata": {
+      "$ref": "#/$defs/RunMetadata"
+    }
+  },
+  "required": [
+    "request",
+    "hotel",
+    "days",
+    "budget",
+    "review",
+    "metadata"
+  ],
+  "title": "FinalItinerary",
+  "type": "object"
+}

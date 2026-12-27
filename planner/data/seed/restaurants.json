@@ -1,0 +1,1555 @@
+[
+  {
+    "id": "rest_001_arabian_tea_house_cafe",
+    "name": "Arabian Tea House Cafe",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "60",
+    "price_per_person_max_aed": "120",
+    "lat": 25.1984766,
+    "lng": 55.2415807,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food",
+      "culture",
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_002_bastakiah_nights",
+    "name": "Bastakiah Nights",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "160",
+    "lat": 25.263,
+    "lng": 55.2978,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food",
+      "heritage"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_003_local_house_restaurant",
+    "name": "Local House Restaurant",
+    "cuisine": "emirati",
+    "tier": "budget",
+    "price_per_person_min_aed": "40",
+    "price_per_person_max_aed": "80",
+    "lat": 25.264,
+    "lng": 55.2968,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_004_bayt_al_wakeel",
+    "name": "Bayt Al Wakeel",
+    "cuisine": "seafood",
+    "tier": "budget",
+    "price_per_person_min_aed": "35",
+    "price_per_person_max_aed": "70",
+    "lat": 25.2647854,
+    "lng": 55.2940233,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food",
+      "creek"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_005_al_khayma",
+    "name": "Al Khayma",
+    "cuisine": "arab",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "70",
+    "price_per_person_max_aed": "130",
+    "lat": 25.0855058,
+    "lng": 55.1393107,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_006_xva_cafe",
+    "name": "XVA Cafe",
+    "cuisine": "cafe",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "45",
+    "price_per_person_max_aed": "90",
+    "lat": 25.2636,
+    "lng": 55.2992,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "cafe",
+      "culture",
+      "low_crowd"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_007_kan_zaman",
+    "name": "Kan Zaman",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "140",
+    "lat": 25.265,
+    "lng": 55.301,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_008_antique_bazaar",
+    "name": "Antique Bazaar",
+    "cuisine": "indian",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "70",
+    "price_per_person_max_aed": "130",
+    "lat": 25.262,
+    "lng": 55.296,
+    "neighborhood_id": "nhood_alfahidi",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_009_al_hallab_restaurant_deira",
+    "name": "Al Hallab Restaurant Deira",
+    "cuisine": "lebanese",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "70",
+    "price_per_person_max_aed": "140",
+    "lat": 25.195934,
+    "lng": 55.2776545,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_010_ashiana_by_vineet",
+    "name": "Ashiana by Vineet",
+    "cuisine": "indian",
+    "tier": "upscale",
+    "price_per_person_min_aed": "180",
+    "price_per_person_max_aed": "320",
+    "lat": 25.2614907,
+    "lng": 55.3139708,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_011_afghan_khorasan_kabab",
+    "name": "Afghan Khorasan Kabab",
+    "cuisine": "afghan",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "50",
+    "lat": 25.271,
+    "lng": 55.318,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_012_al_uras_iranian_restaurant",
+    "name": "Al Uras Iranian Restaurant",
+    "cuisine": "persian",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "60",
+    "lat": 25.2685,
+    "lng": 55.3105,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_013_lebanese_flower_deira",
+    "name": "Lebanese Flower Deira",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "65",
+    "lat": 25.2705,
+    "lng": 55.314,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_014_al_mandi_al_yemeni",
+    "name": "Al Mandi Al Yemeni",
+    "cuisine": "yemeni",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "55",
+    "lat": 25.2675,
+    "lng": 55.3165,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_015_automatic_restaurant_deira",
+    "name": "Automatic Restaurant Deira",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "35",
+    "price_per_person_max_aed": "70",
+    "lat": 25.2668,
+    "lng": 55.3112,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_016_fish_market_restaurant",
+    "name": "Fish Market Restaurant",
+    "cuisine": "seafood",
+    "tier": "upscale",
+    "price_per_person_min_aed": "200",
+    "price_per_person_max_aed": "350",
+    "lat": 25.2545,
+    "lng": 55.33,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "seafood"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_017_ravi_restaurant",
+    "name": "Ravi Restaurant",
+    "cuisine": "pakistani",
+    "tier": "budget",
+    "price_per_person_min_aed": "20",
+    "price_per_person_max_aed": "45",
+    "lat": 25.2488,
+    "lng": 55.3045,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_018_sind_punjab_restaurant",
+    "name": "Sind Punjab Restaurant",
+    "cuisine": "pakistani",
+    "tier": "budget",
+    "price_per_person_min_aed": "20",
+    "price_per_person_max_aed": "40",
+    "lat": 25.2611333,
+    "lng": 55.2926032,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_019_saravana_bhavan_karama",
+    "name": "Saravana Bhavan Karama",
+    "cuisine": "indian",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "50",
+    "lat": 25.2495,
+    "lng": 55.3035,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food",
+      "vegetarian"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_020_special_ostadi_club",
+    "name": "Special Ostadi Club",
+    "cuisine": "persian",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "55",
+    "lat": 25.2505,
+    "lng": 55.306,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_021_karachi_darbar",
+    "name": "Karachi Darbar",
+    "cuisine": "pakistani",
+    "tier": "budget",
+    "price_per_person_min_aed": "20",
+    "price_per_person_max_aed": "45",
+    "lat": 25.2746322,
+    "lng": 55.3313768,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_022_betawi_restaurant",
+    "name": "Betawi Restaurant",
+    "cuisine": "indonesian",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "50",
+    "lat": 25.249,
+    "lng": 55.307,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_023_al_refai_restaurant",
+    "name": "Al Refai Restaurant",
+    "cuisine": "kuwaiti",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "60",
+    "lat": 25.248,
+    "lng": 55.3025,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_024_bombay_chowpatty",
+    "name": "Bombay Chowpatty",
+    "cuisine": "indian",
+    "tier": "budget",
+    "price_per_person_min_aed": "15",
+    "price_per_person_max_aed": "35",
+    "lat": 25.2472,
+    "lng": 55.305,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food",
+      "street_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_025_the_sum_of_us",
+    "name": "The Sum of Us",
+    "cuisine": "cafe",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "60",
+    "price_per_person_max_aed": "110",
+    "lat": 25.188,
+    "lng": 55.274,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "cafe",
+      "brunch"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_026_patio_downtown",
+    "name": "Patio Downtown",
+    "cuisine": "international",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "160",
+    "lat": 25.195,
+    "lng": 55.2755,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_027_eataly_dubai_mall",
+    "name": "Eataly Dubai Mall",
+    "cuisine": "italian",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "160",
+    "lat": 25.1975,
+    "lng": 55.279,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "dining",
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_028_reem_al_bawadi_downtown",
+    "name": "Reem Al Bawadi Downtown",
+    "cuisine": "lebanese",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "170",
+    "lat": 25.197121,
+    "lng": 55.2708526,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_029_thiptara",
+    "name": "Thiptara",
+    "cuisine": "thai",
+    "tier": "upscale",
+    "price_per_person_min_aed": "220",
+    "price_per_person_max_aed": "400",
+    "lat": 25.1935,
+    "lng": 55.275,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "dining",
+      "waterfront"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_030_zuma_dubai",
+    "name": "Zuma Dubai",
+    "cuisine": "japanese",
+    "tier": "upscale",
+    "price_per_person_min_aed": "280",
+    "price_per_person_max_aed": "500",
+    "lat": 25.207,
+    "lng": 55.2765,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_031_carnival_by_tresind",
+    "name": "Carnival by Tresind",
+    "cuisine": "indian",
+    "tier": "upscale",
+    "price_per_person_min_aed": "250",
+    "price_per_person_max_aed": "450",
+    "lat": 25.2113441,
+    "lng": 55.282481,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_032_manila_grill",
+    "name": "Manila Grill",
+    "cuisine": "filipino",
+    "tier": "budget",
+    "price_per_person_min_aed": "35",
+    "price_per_person_max_aed": "70",
+    "lat": 25.1865,
+    "lng": 55.272,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_033_jones_the_grocer_downtown",
+    "name": "Jones the Grocer Downtown",
+    "cuisine": "international",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "150",
+    "lat": 25.191,
+    "lng": 55.276,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "cafe",
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_034_allo_beirut_business_bay",
+    "name": "Allo Beirut Business Bay",
+    "cuisine": "lebanese",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "70",
+    "price_per_person_max_aed": "130",
+    "lat": 25.0944293,
+    "lng": 55.1846514,
+    "neighborhood_id": "nhood_business_bay",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_035_the_maine_oyster_bar",
+    "name": "The Maine Oyster Bar",
+    "cuisine": "seafood",
+    "tier": "upscale",
+    "price_per_person_min_aed": "200",
+    "price_per_person_max_aed": "380",
+    "lat": 25.073006,
+    "lng": 55.1278556,
+    "neighborhood_id": "nhood_business_bay",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_036_brasserie_ang",
+    "name": "Brasserie Angé",
+    "cuisine": "french",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "100",
+    "price_per_person_max_aed": "190",
+    "lat": 25.183,
+    "lng": 55.2645,
+    "neighborhood_id": "nhood_business_bay",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_037_piacere",
+    "name": "Piacere",
+    "cuisine": "italian",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "170",
+    "lat": 25.186,
+    "lng": 55.27,
+    "neighborhood_id": "nhood_business_bay",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_038_salt_business_bay",
+    "name": "Salt Business Bay",
+    "cuisine": "burgers",
+    "tier": "budget",
+    "price_per_person_min_aed": "40",
+    "price_per_person_max_aed": "80",
+    "lat": 25.1875,
+    "lng": 55.2655,
+    "neighborhood_id": "nhood_business_bay",
+    "tags": [
+      "casual"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_039_pierchic",
+    "name": "Pierchic",
+    "cuisine": "seafood",
+    "tier": "upscale",
+    "price_per_person_min_aed": "300",
+    "price_per_person_max_aed": "550",
+    "lat": 25.1415,
+    "lng": 55.185,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "dining",
+      "waterfront"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_040_asia_asia",
+    "name": "Asia Asia",
+    "cuisine": "asian",
+    "tier": "upscale",
+    "price_per_person_min_aed": "200",
+    "price_per_person_max_aed": "380",
+    "lat": 25.081,
+    "lng": 55.142,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_041_the_cheesecake_factory_marina",
+    "name": "The Cheesecake Factory Marina",
+    "cuisine": "american",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "170",
+    "lat": 25.077,
+    "lng": 55.1395,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_042_bice_mare",
+    "name": "BiCE Mare",
+    "cuisine": "italian",
+    "tier": "upscale",
+    "price_per_person_min_aed": "220",
+    "price_per_person_max_aed": "400",
+    "lat": 25.0785,
+    "lng": 55.133,
+    "neighborhood_id": "nhood_jbr",
+    "tags": [
+      "dining",
+      "seafood"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_043_ravi_marina",
+    "name": "Ravi Marina",
+    "cuisine": "pakistani",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "50",
+    "lat": 25.0825,
+    "lng": 55.145,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_044_al_fanar_restaurant_cafe_marina",
+    "name": "Al Fanar Restaurant & Cafe Marina",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "150",
+    "lat": 25.08,
+    "lng": 55.141,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "local_food",
+      "culture"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_045_fisherman_s_wharf_marina",
+    "name": "Fisherman's Wharf Marina",
+    "cuisine": "seafood",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "100",
+    "price_per_person_max_aed": "180",
+    "lat": 25.0795223,
+    "lng": 55.142114,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "seafood"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_046_gourmet_burger_kitchen_jbr",
+    "name": "Gourmet Burger Kitchen JBR",
+    "cuisine": "burgers",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "60",
+    "price_per_person_max_aed": "110",
+    "lat": 25.0778,
+    "lng": 55.134,
+    "neighborhood_id": "nhood_jbr",
+    "tags": [
+      "casual",
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_047_p_f_chang_s_jbr",
+    "name": "P.F. Chang's JBR",
+    "cuisine": "asian",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "160",
+    "lat": 25.0788,
+    "lng": 55.1355,
+    "neighborhood_id": "nhood_jbr",
+    "tags": [
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_048_noodle_house_marina",
+    "name": "Noodle House Marina",
+    "cuisine": "asian",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "70",
+    "price_per_person_max_aed": "130",
+    "lat": 25.0815,
+    "lng": 55.1405,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "casual"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_049_kaak_beirut_satwa",
+    "name": "Kaak Beirut Satwa",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "15",
+    "price_per_person_max_aed": "40",
+    "lat": 25.2225,
+    "lng": 55.271,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "local_food",
+      "street_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_050_al_ustad_special_kabab",
+    "name": "Al Ustad Special Kabab",
+    "cuisine": "persian",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "60",
+    "lat": 25.224,
+    "lng": 55.2695,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_051_compoun_d",
+    "name": "Compoun'D",
+    "cuisine": "international",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "150",
+    "lat": 25.205,
+    "lng": 55.26,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "dining",
+      "low_crowd"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_052_the_lighthouse_restaurant",
+    "name": "The Lighthouse Restaurant",
+    "cuisine": "seafood",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "100",
+    "price_per_person_max_aed": "180",
+    "lat": 25.21,
+    "lng": 55.248,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "seafood",
+      "beach"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_053_3_fils",
+    "name": "3 Fils",
+    "cuisine": "seafood",
+    "tier": "upscale",
+    "price_per_person_min_aed": "180",
+    "price_per_person_max_aed": "320",
+    "lat": 25.206,
+    "lng": 55.245,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "seafood",
+      "low_crowd"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_054_logma_jumeirah",
+    "name": "Logma Jumeirah",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "60",
+    "price_per_person_max_aed": "120",
+    "lat": 25.2005,
+    "lng": 55.252,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "local_food",
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_055_r_ya_dubai",
+    "name": "Rüya Dubai",
+    "cuisine": "turkish",
+    "tier": "upscale",
+    "price_per_person_min_aed": "250",
+    "price_per_person_max_aed": "450",
+    "lat": 25.141,
+    "lng": 55.1865,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_056_pai_thai",
+    "name": "Pai Thai",
+    "cuisine": "thai",
+    "tier": "upscale",
+    "price_per_person_min_aed": "200",
+    "price_per_person_max_aed": "360",
+    "lat": 25.1405,
+    "lng": 55.186,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_057_paul_mall_of_the_emirates",
+    "name": "Paul Mall of the Emirates",
+    "cuisine": "cafe",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "50",
+    "price_per_person_max_aed": "100",
+    "lat": 25.1185,
+    "lng": 55.2008,
+    "neighborhood_id": "nhood_barsha",
+    "tags": [
+      "cafe",
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_058_nando_s_al_barsha",
+    "name": "Nando's Al Barsha",
+    "cuisine": "portuguese",
+    "tier": "budget",
+    "price_per_person_min_aed": "40",
+    "price_per_person_max_aed": "80",
+    "lat": 25.116,
+    "lng": 55.1995,
+    "neighborhood_id": "nhood_barsha",
+    "tags": [
+      "casual",
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_059_midnight_madness_al_barsha",
+    "name": "Midnight Madness Al Barsha",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "35",
+    "price_per_person_max_aed": "70",
+    "lat": 25.1145,
+    "lng": 55.2015,
+    "neighborhood_id": "nhood_barsha",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_060_zafran_indian_bistro",
+    "name": "Zafran Indian Bistro",
+    "cuisine": "indian",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "150",
+    "lat": 25.118,
+    "lng": 55.2012,
+    "neighborhood_id": "nhood_barsha",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_061_shake_shack_moe",
+    "name": "Shake Shack MOE",
+    "cuisine": "burgers",
+    "tier": "budget",
+    "price_per_person_min_aed": "40",
+    "price_per_person_max_aed": "80",
+    "lat": 25.1178,
+    "lng": 55.2,
+    "neighborhood_id": "nhood_barsha",
+    "tags": [
+      "casual",
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_062_japadog",
+    "name": "Japadog",
+    "cuisine": "japanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "60",
+    "lat": 25.117,
+    "lng": 55.199,
+    "neighborhood_id": "nhood_barsha",
+    "tags": [
+      "casual"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_063_cafe_arabica_al_seef",
+    "name": "Cafe Arabica Al Seef",
+    "cuisine": "cafe",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "55",
+    "lat": 25.2635,
+    "lng": 55.3015,
+    "neighborhood_id": "nhood_alseef",
+    "tags": [
+      "cafe",
+      "creek"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_064_ghailan_restaurant",
+    "name": "Ghailan Restaurant",
+    "cuisine": "yemeni",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "55",
+    "lat": 25.2625,
+    "lng": 55.3005,
+    "neighborhood_id": "nhood_alseef",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_065_the_sum_of_us_al_seef",
+    "name": "The Sum of Us Al Seef",
+    "cuisine": "cafe",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "55",
+    "price_per_person_max_aed": "100",
+    "lat": 25.264,
+    "lng": 55.3025,
+    "neighborhood_id": "nhood_alseef",
+    "tags": [
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_066_operation_falafel_marina",
+    "name": "Operation Falafel Marina",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "55",
+    "lat": 25.0808,
+    "lng": 55.139,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "local_food",
+      "street_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_067_operation_falafel_jbr",
+    "name": "Operation Falafel JBR",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "55",
+    "lat": 25.0782,
+    "lng": 55.1338,
+    "neighborhood_id": "nhood_jbr",
+    "tags": [
+      "local_food",
+      "street_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_068_zaatar_w_zeit_downtown",
+    "name": "Zaatar W Zeit Downtown",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "60",
+    "lat": 25.2686523,
+    "lng": 55.3174287,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "local_food",
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_069_zaatar_w_zeit_marina",
+    "name": "Zaatar W Zeit Marina",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "60",
+    "lat": 25.2686523,
+    "lng": 55.3174287,
+    "neighborhood_id": "nhood_marina",
+    "tags": [
+      "local_food",
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_070_claypot_karama",
+    "name": "Claypot Karama",
+    "cuisine": "indian",
+    "tier": "budget",
+    "price_per_person_min_aed": "25",
+    "price_per_person_max_aed": "50",
+    "lat": 25.2482,
+    "lng": 55.3038,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_071_calicut_paragon_deira",
+    "name": "Calicut Paragon Deira",
+    "cuisine": "indian",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "50",
+    "price_per_person_max_aed": "100",
+    "lat": 25.1029819,
+    "lng": 55.1753261,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food",
+      "seafood"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_072_bu_qtair",
+    "name": "Bu Qtair",
+    "cuisine": "seafood",
+    "tier": "budget",
+    "price_per_person_min_aed": "40",
+    "price_per_person_max_aed": "80",
+    "lat": 25.2065,
+    "lng": 55.2475,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "local_food",
+      "seafood",
+      "beach"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_073_al_fanar_festival_city",
+    "name": "Al Fanar Festival City",
+    "cuisine": "emirati",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "150",
+    "lat": 25.221,
+    "lng": 55.353,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "local_food",
+      "culture"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_074_lebanos_cafe",
+    "name": "Lebanos Cafe",
+    "cuisine": "lebanese",
+    "tier": "budget",
+    "price_per_person_min_aed": "30",
+    "price_per_person_max_aed": "65",
+    "lat": 25.0772518,
+    "lng": 55.1503132,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food",
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_075_trader_vic_s",
+    "name": "Trader Vic's",
+    "cuisine": "international",
+    "tier": "upscale",
+    "price_per_person_min_aed": "180",
+    "price_per_person_max_aed": "320",
+    "lat": 25.2175,
+    "lng": 55.282,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "dining",
+      "nightlife"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_076_at_mosphere",
+    "name": "At.mosphere",
+    "cuisine": "international",
+    "tier": "upscale",
+    "price_per_person_min_aed": "400",
+    "price_per_person_max_aed": "800",
+    "lat": 25.197,
+    "lng": 55.2741,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "dining",
+      "icons"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_077_houstons_jbr",
+    "name": "Houstons JBR",
+    "cuisine": "american",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "160",
+    "lat": 25.079,
+    "lng": 55.1345,
+    "neighborhood_id": "nhood_jbr",
+    "tags": [
+      "family"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_078_clinton_st_baking_company",
+    "name": "Clinton St. Baking Company",
+    "cuisine": "american",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "80",
+    "price_per_person_max_aed": "150",
+    "lat": 25.1855,
+    "lng": 55.277,
+    "neighborhood_id": "nhood_downtown",
+    "tags": [
+      "brunch",
+      "cafe"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_079_ibn_albahr",
+    "name": "Ibn AlBahr",
+    "cuisine": "seafood",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "100",
+    "price_per_person_max_aed": "180",
+    "lat": 25.1151736,
+    "lng": 55.1426337,
+    "neighborhood_id": "nhood_jbr",
+    "tags": [
+      "seafood",
+      "beach"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_080_raju_omlet",
+    "name": "Raju Omlet",
+    "cuisine": "indian",
+    "tier": "budget",
+    "price_per_person_min_aed": "15",
+    "price_per_person_max_aed": "35",
+    "lat": 25.247,
+    "lng": 55.3058,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "local_food",
+      "street_food"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_081_shabestan",
+    "name": "Shabestan",
+    "cuisine": "persian",
+    "tier": "upscale",
+    "price_per_person_min_aed": "180",
+    "price_per_person_max_aed": "320",
+    "lat": 25.254,
+    "lng": 55.329,
+    "neighborhood_id": "nhood_deira",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_082_tomo",
+    "name": "Tomo",
+    "cuisine": "japanese",
+    "tier": "upscale",
+    "price_per_person_min_aed": "200",
+    "price_per_person_max_aed": "380",
+    "lat": 25.229,
+    "lng": 55.291,
+    "neighborhood_id": "nhood_karama",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_083_the_maine_sushi_poke",
+    "name": "The Maine Sushi & Poke",
+    "cuisine": "japanese",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "90",
+    "price_per_person_max_aed": "170",
+    "lat": 25.073006,
+    "lng": 55.1278556,
+    "neighborhood_id": "nhood_jbr",
+    "tags": [
+      "dining"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "rest_084_comptoir_102",
+    "name": "Comptoir 102",
+    "cuisine": "cafe",
+    "tier": "mid_range",
+    "price_per_person_min_aed": "70",
+    "price_per_person_max_aed": "130",
+    "lat": 25.2085,
+    "lng": 55.2505,
+    "neighborhood_id": "nhood_jumeirah",
+    "tags": [
+      "cafe",
+      "healthy",
+      "low_crowd"
+    ],
+    "provenance_kind": "estimated",
+    "source_name": "Curated price tier; coords © OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/places-to-eat/",
+    "as_of": "2026-10-31"
+  }
+]

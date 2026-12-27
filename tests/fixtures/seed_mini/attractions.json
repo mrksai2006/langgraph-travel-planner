@@ -1,0 +1,449 @@
+[
+  {
+    "id": "attr_dubai_museum",
+    "name": "Dubai Museum",
+    "category": "museum",
+    "tags": [
+      "culture",
+      "heritage",
+      "history"
+    ],
+    "lat": 25.2635211,
+    "lng": 55.2971826,
+    "neighborhood_id": "nhood_alfahidi",
+    "visit_minutes": 75,
+    "price_aed": "3",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "14:00",
+          "end": "20:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    "outdoor": false,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.dubaiculture.gov.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_al_fahidi",
+    "name": "Al Fahidi Historical Neighbourhood",
+    "category": "heritage",
+    "tags": [
+      "culture",
+      "heritage",
+      "walkable",
+      "low_crowd"
+    ],
+    "lat": 25.264182,
+    "lng": 55.3002047,
+    "neighborhood_id": "nhood_alfahidi",
+    "visit_minutes": 90,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "11:00",
+        "end": "15:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/en/articles/al-fahidi-historical-neighbourhood/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_spice_souk",
+    "name": "Spice Souk",
+    "category": "souk",
+    "tags": [
+      "culture",
+      "local_food",
+      "shopping"
+    ],
+    "lat": 25.267564,
+    "lng": 55.297247,
+    "neighborhood_id": "nhood_deira",
+    "visit_minutes": 45,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_abra",
+    "name": "Dubai Creek Abra Crossing",
+    "category": "experience",
+    "tags": [
+      "culture",
+      "creek",
+      "local_life",
+      "low_crowd"
+    ],
+    "lat": 25.2589287,
+    "lng": 55.3106418,
+    "neighborhood_id": "nhood_deira",
+    "visit_minutes": 30,
+    "price_aed": "1",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "09:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.rta.ae/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_jumeirah_beach",
+    "name": "Jumeirah Beach",
+    "category": "beach",
+    "tags": [
+      "beaches",
+      "outdoor",
+      "relaxed"
+    ],
+    "lat": 25.1847978,
+    "lng": 55.2241746,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "medium",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "attr_kite_beach",
+    "name": "Kite Beach",
+    "category": "beach",
+    "tags": [
+      "beaches",
+      "outdoor",
+      "sports",
+      "low_crowd"
+    ],
+    "lat": 25.1629944,
+    "lng": 55.2063507,
+    "neighborhood_id": "nhood_jumeirah",
+    "visit_minutes": 120,
+    "price_aed": "0",
+    "price_source": "verified",
+    "price_source_name": "Official attraction site / Visit Dubai",
+    "crowd_level": "low",
+    "peak_hours": [
+      {
+        "start": "15:00",
+        "end": "19:00"
+      }
+    ],
+    "opening_hours": {
+      "always_open": false,
+      "monday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "tuesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "wednesday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "thursday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "friday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "saturday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ],
+      "sunday": [
+        {
+          "start": "06:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    "outdoor": true,
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai / official site; coords \u00a9 OpenStreetMap contributors",
+    "source_url": "https://www.visitdubai.com/",
+    "as_of": "2026-10-31"
+  }
+]

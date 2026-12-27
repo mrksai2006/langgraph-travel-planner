@@ -1,0 +1,172 @@
+[
+  {
+    "id": "nhood_alfahidi",
+    "name": "Al Fahidi / Bur Dubai",
+    "lat": 25.2635,
+    "lng": 55.2972,
+    "vibe_tags": [
+      "culture",
+      "heritage",
+      "walkable"
+    ],
+    "avg_hotel_tier": "budget",
+    "nearest_metro": "Al Fahidi",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_deira",
+    "name": "Deira",
+    "lat": 25.2691743,
+    "lng": 55.3076094,
+    "vibe_tags": [
+      "souks",
+      "creek",
+      "local_food"
+    ],
+    "avg_hotel_tier": "budget",
+    "nearest_metro": "Baniyas Square",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_karama",
+    "name": "Al Karama",
+    "lat": 25.25,
+    "lng": 55.3028,
+    "vibe_tags": [
+      "local_food",
+      "budget",
+      "authentic"
+    ],
+    "avg_hotel_tier": "budget",
+    "nearest_metro": "ADCB",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_downtown",
+    "name": "Downtown Dubai",
+    "lat": 25.2014367,
+    "lng": 55.2695451,
+    "vibe_tags": [
+      "icons",
+      "shopping",
+      "nightlife"
+    ],
+    "avg_hotel_tier": "upscale",
+    "nearest_metro": "Burj Khalifa / Dubai Mall",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_marina",
+    "name": "Dubai Marina",
+    "lat": 25.0708766,
+    "lng": 55.1387113,
+    "vibe_tags": [
+      "waterfront",
+      "dining",
+      "nightlife"
+    ],
+    "avg_hotel_tier": "upscale",
+    "nearest_metro": "DMCC",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_jbr",
+    "name": "JBR",
+    "lat": 25.0782,
+    "lng": 55.1335,
+    "vibe_tags": [
+      "beach",
+      "family",
+      "dining"
+    ],
+    "avg_hotel_tier": "mid_range",
+    "nearest_metro": "DMCC",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_jumeirah",
+    "name": "Jumeirah",
+    "lat": 25.198,
+    "lng": 55.24,
+    "vibe_tags": [
+      "beach",
+      "culture",
+      "relaxed"
+    ],
+    "avg_hotel_tier": "upscale",
+    "nearest_metro": "Emirates Towers",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_barsha",
+    "name": "Al Barsha",
+    "lat": 25.1212029,
+    "lng": 55.2004469,
+    "vibe_tags": [
+      "shopping",
+      "family",
+      "value"
+    ],
+    "avg_hotel_tier": "mid_range",
+    "nearest_metro": "Mall of the Emirates",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_business_bay",
+    "name": "Business Bay",
+    "lat": 25.1913122,
+    "lng": 55.2603981,
+    "vibe_tags": [
+      "modern",
+      "canal",
+      "dining"
+    ],
+    "avg_hotel_tier": "mid_range",
+    "nearest_metro": "Business Bay",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  },
+  {
+    "id": "nhood_alseef",
+    "name": "Al Seef",
+    "lat": 25.263,
+    "lng": 55.302,
+    "vibe_tags": [
+      "heritage",
+      "creek",
+      "walkable"
+    ],
+    "avg_hotel_tier": "mid_range",
+    "nearest_metro": "Al Ghubaiba",
+    "provenance_kind": "verified",
+    "source_name": "Visit Dubai neighborhoods",
+    "source_url": "https://www.visitdubai.com/en/explore-dubai/",
+    "as_of": "2026-10-31"
+  }
+]
