@@ -1,33 +1,47 @@
 # Dubai AI Travel Planner
 
-A multi-agent system that turns a natural-language Dubai trip request into a practical itinerary. LangGraph coordinates destination research, logistics, budget, and review. The design lives in `docs/`.
+A multi-agent LangGraph app that turns a natural-language Dubai trip request into a budget-checked, day-by-day itinerary — with a live agent trace you can watch.
 
-Phases 0–7 are in place: schemas, curated Dubai seed data, tools/transport, deterministic domain services, the LLM layer (Groq for orchestrator/research/logistics/budget; Ollama Cloud `nemotron-3-ultra` for review), the LangGraph orchestration with a parallel research/logistics fan-out, a bounded review-revise loop, and streamed agent events, and a Streamlit UI with a live agent trace. The default test suite uses a fake LLM and does not need an API key or network access.
+![Dubai AI Travel Planner — agent trace and itinerary](docs/screenshots/planner.png)
 
-## Requirements
+## Features
 
-- Python 3.11 or newer
+- **Five cooperating agents** orchestrated with LangGraph: orchestrator, destination research, logistics, budget, and review.
+- **Parallel fan-out** — destination research and logistics preparation run concurrently, then merge into day planning.
+- **Bounded review loop** — the review agent checks budget, schedule feasibility, preferences, and duplicates, and routes back for revisions (up to `MAX_REVISIONS`).
+- **Deterministic where it matters** — distances, travel times, fares, and budget math are plain Python over a curated Dubai dataset; the LLM handles parsing, ranking, and narrative.
+- **Provenance on every fact** — prices and durations are tagged `verified`, `api`, or `estimated` so the UI shows how trustworthy each value is.
+- **Offline-first** — runs end to end with a fake LLM (`--fake`) and the bundled seed data; no API key or network needed for tests or demos.
+- **Observable** — every agent step emits an event; the Streamlit UI renders a live trace, and each run writes `runs/<run_id>.jsonl`.
+- **Two interfaces** — a CLI (`python -m planner`) that prints the final itinerary as JSON, and a Streamlit UI.
 
-## Setup
+| Budget breakdown |
+| --- |
+| ![Budget panel](docs/screenshots/budget.png) |
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Orchestration | LangGraph, LangChain Core |
+| LLMs | Groq (orchestrator, research, logistics, budget, parser, narrative); Ollama Cloud `nemotron-3-ultra` for review; Gemini supported via `langchain-google-genai` |
+| Schemas | Pydantic v2, pydantic-settings |
+| Data | Curated JSON seed data in `planner/data/seed/`, optional SQLite build (`planner.db`) |
+| UI | Streamlit, PyDeck |
+| Tooling | pytest, ruff, mypy (strict), GitHub Actions CI |
+
+## Setup and run
+
+Requires Python 3.11+.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 cp .env.example .env
 ```
 
-For real LLM calls, set `GROQ_API_KEY` (parser/research/logistics/budget/narrative) and
-`OLLAMA_API_KEY` (review via Ollama Cloud). Leave keys empty to keep using the fake provider in tests.
-`ENABLE_WEATHER_API` can stay `true`; live weather arrives in Phase 8.
-
-Optional on-demand parser evaluation (needs Groq + network):
-
-```bash
-LLM_PROVIDER=groq GROQ_API_KEY=... pytest -m network tests/integration/test_parser_eval.py
-```
-
-## Run
+For real LLM calls, set `GROQ_API_KEY` and `OLLAMA_API_KEY` in `.env`. Leave them empty to use the fake provider (tests and `--fake` demos never need keys).
 
 ### Command line
 
@@ -38,44 +52,26 @@ python -m planner --demo --fake             # over-budget demo: BUD-001 → budg
 python -m planner --example --fake --strict # 10-hour day cap → schedule revision
 ```
 
-Agent events stream to stderr while the graph runs, and the final `FinalItinerary` is printed as JSON on stdout. Every run also writes `runs/<run_id>.jsonl` (disable with `--no-log`). Exit codes: 0 planned, 2 out of scope, 1 error.
+Agent events stream to stderr while the graph runs; the final `FinalItinerary` is printed as JSON on stdout. Each run also writes `runs/<run_id>.jsonl` (disable with `--no-log`). Exit codes: `0` planned, `2` out of scope, `1` error.
 
-Set `CHECKPOINTER=memory` to keep LangGraph checkpoints for step-through replay, and `LANGSMITH_TRACING=true` plus `LANGSMITH_API_KEY` to send traces to LangSmith.
-
-### Streamlit
+### Streamlit UI
 
 ```bash
 streamlit run app/streamlit_app.py
 ```
 
-The page has five panels:
+The page has an input panel (free-text request, sample prompts, offline fake LLM / strict review / live weather toggles), a live **Agent trace**, and **Itinerary**, **Budget**, and **Review** panels.
 
-- **Input:** a free-text request, sample prompts (the example, the over-budget demo, and an out-of-scope request), and sidebar options for the offline fake LLM, strict review, live weather, and an optional start date.
-- **Agent trace:** updates live while the graph runs. One status box per node execution shows its tool calls and outputs, the active agents are highlighted, and revisions are marked by iteration.
-- **Itinerary:** day-by-day cards with time slots, travel legs (mode, duration, distance, cost), and provenance badges (verified, API, estimated).
-- **Budget:** a budget gauge, a category chart, the verified/API/estimated share, the alternatives table with AED savings, and every line item.
-- **Review:** issues grouped by iteration and rule ID, plus the revisions that were applied.
+### Curated dataset (optional)
 
-The fake LLM is on by default when an API key is missing. It recognizes the sample prompts and parses any other text as the example request. The live-weather toggle is wired through settings, but runs use climate normals until Phase 8 adds the Open-Meteo forecast.
-
-### Curated dataset
-
-Seed JSON lives in `planner/data/seed/`. Build the local SQLite database (no network required once seeds exist):
+The app reads the JSON seeds in `planner/data/seed/` directly. To build the SQLite mirror used for faster queries:
 
 ```bash
-python scripts/generate_seed_data.py   # optional: refresh seeds from Overpass cache + curation
-python scripts/build_dataset.py        # writes planner.db + travel_matrix after quality checks
+python scripts/build_dataset.py --skip-travel-matrix   # writes planner.db after quality checks
+python scripts/build_dataset.py                        # also builds the travel matrix
 ```
 
-Use `--skip-travel-matrix` for a faster smoke build without the route matrix.
-
-Optional Overpass bootstrap (cached under `.cache/overpass/`):
-
-```bash
-python scripts/build_dataset.py --fetch-overpass --regenerate-seed
-```
-
-## Checks
+### Checks
 
 ```bash
 ruff check .
@@ -84,4 +80,90 @@ mypy
 pytest
 ```
 
-CI runs these same commands on Python 3.11 and does not inject an LLM key.
+CI runs the same commands on Python 3.11 with `LLM_PROVIDER=fake` and no LLM keys.
+
+## How it works
+
+```text
+                ┌────────────────────┐
+                │   parse_request    │  natural language → TripRequest
+                └─────────┬──────────┘
+                          ▼
+                ┌────────────────────┐
+                │    orchestrator    │  scope check + dispatch
+                └───┬────────────┬───┘
+                    ▼            ▼        (parallel fan-out)
+        ┌─────────────────┐  ┌──────────────────┐
+        │ destination_    │  │ logistics_       │
+        │ research        │  │ prepare          │
+        └────────┬────────┘  └────────┬─────────┘
+                 └──────────┬─────────┘
+                            ▼
+                ┌────────────────────┐
+                │   logistics_plan   │  cluster, sequence, travel legs
+                └─────────┬──────────┘
+                          ▼
+                ┌────────────────────┐
+                │       budget       │  cost estimate + alternatives
+                └─────────┬──────────┘
+                          ▼
+                ┌────────────────────┐      fail      ┌────────────────┐
+                │       review       │ ─────────────► │ revision_router│
+                └─────────┬──────────┘                └───┬────────┬───┘
+                     pass │                               │        │
+                          ▼                               ▼        ▼
+                ┌────────────────────┐          budget_adjust / logistics_plan /
+                │      finalize      │          research / prepare (bounded loop)
+                └────────────────────┘
+```
+
+- **Domain services** (`planner/services/`) are independent of the graph and fully unit-tested: `parser`, `research`, `logistics`, `budget`, `review`, `revision`, `narrative`.
+- **Tools** (`planner/tools/`) wrap the dataset and optional APIs (places, routes, hotels, prices, weather, transport) behind a typed protocol with provenance.
+- **Observability** (`planner/observability/`) emits `AgentEvent`s to console, JSONL, and the Streamlit live trace; optional LangSmith tracing via `LANGSMITH_TRACING=true`.
+
+More detail: [architecture](docs/architecture.md) · [playbook (runtime call sequence)](docs/playbook.md) · [research notes](docs/research.md) · [implementation plan](docs/implementationPlan.md).
+
+## Project structure
+
+```text
+langgraph-travel-planner/
+├── app/
+│   └── streamlit_app.py         # Streamlit UI entry point
+├── planner/
+│   ├── __main__.py              # CLI entry: python -m planner
+│   ├── config.py                # Settings (env vars, providers, limits)
+│   ├── llm.py, llm_fake.py      # LLM factory + offline fake model
+│   ├── graph/                   # state, nodes, graph wiring, runner
+│   ├── services/                # parser, research, logistics, budget, review, revision, narrative
+│   ├── tools/                   # places, routes, hotels, prices, weather, transport, geo
+│   ├── schemas/                 # Pydantic models (request, places, logistics, budget, review, itinerary)
+│   ├── data/                    # repository, build, quality, seed/*.json
+│   ├── observability/           # events, metrics, sinks, tracer
+│   └── ui/view.py               # view-model helpers for the Streamlit panels
+├── scripts/                     # build_dataset.py, generate_seed_data.py
+├── tests/                       # unit + integration tests (fake LLM, offline)
+├── docs/                        # architecture, playbook, research, plan, screenshots
+├── .github/workflows/ci.yml
+├── pyproject.toml
+└── .env.example
+```
+
+## Environment variables
+
+See [`.env.example`](.env.example) for the full list. Main ones:
+
+| Variable | Required | Default | Purpose |
+| --- | --- | --- | --- |
+| `LLM_PROVIDER` | No | `groq` | Default provider for all roles (`groq`, `ollama`, `google`, `fake`) |
+| `LLM_MODEL` | No | `openai/gpt-oss-120b` | Default model |
+| `GROQ_API_KEY` | For live runs | — | Groq API key |
+| `OLLAMA_API_KEY` | For live runs | — | Ollama Cloud key (review agent) |
+| `LLM_PROVIDER_REVIEW` / `LLM_MODEL_REVIEW` | No | `ollama` / `nemotron-3-ultra` | Review-role override |
+| `MAX_REVISIONS` | No | `3` | Hard cap on review-revise iterations |
+| `BUDGET_BUFFER_PCT` | No | `0.10` | Budget tolerance |
+| `ENABLE_WEATHER_API` | No | `true` | Live weather toggle (climate normals until enabled) |
+| `LANGSMITH_TRACING` / `LANGSMITH_API_KEY` | No | off | Optional LangSmith traces |
+
+## License
+
+MIT — see [LICENSE](LICENSE).
