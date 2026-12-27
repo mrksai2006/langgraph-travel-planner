@@ -1,4 +1,4 @@
-# Dubai AI Travel Planner
+# AI Travel Planner For Dubai
 
 A multi-agent LangGraph app that turns a natural-language Dubai trip request into a budget-checked, day-by-day itinerary — with a live agent trace you can watch.
 
