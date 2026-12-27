@@ -68,8 +68,8 @@ def test_get_chat_model_routes_review_to_ollama(clean_env: None) -> None:
     review = get_chat_model("review", settings)
     research = get_chat_model("research", settings)
     assert review.__class__.__name__ == "ChatOpenAI"
-    assert review.model_name == "nemotron-3-ultra"
-    assert review.openai_api_base == "https://ollama.com/v1"
+    assert getattr(review, "model_name", None) == "nemotron-3-ultra"
+    assert getattr(review, "openai_api_base", None) == "https://ollama.com/v1"
     assert research.__class__.__name__ == "ChatGroq"
     assert settings.temperature_for_role("review") == REVIEW_TEMPERATURE
     assert settings.temperature_for_role("parser") == PARSER_TEMPERATURE
