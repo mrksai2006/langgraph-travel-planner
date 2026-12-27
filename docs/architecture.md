@@ -482,8 +482,8 @@ class AgentEvent(BaseModel):
 
 ```text
 # .env.example
-LLM_PROVIDER=openai           # or anthropic, azure_openai, ollama, ...
-LLM_MODEL=
+LLM_PROVIDER=groq             # or google_genai/gemini, ollama, openai, fake
+LLM_MODEL=openai/gpt-oss-120b
 LLM_API_KEY=
 ENABLE_WEATHER_API=true
 MAX_REVISIONS=3
